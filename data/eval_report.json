@@ -1,0 +1,191 @@
+{
+  "mode": "live_llm",
+  "langsmith_tracing_active": true,
+  "total_scenarios": 20,
+  "avg_extraction_f1": 0.9993,
+  "tiv_math_accuracy": 1.0,
+  "triage_precision": 1.0,
+  "verifier_pass_rate": 1.0,
+  "scenarios": [
+    {
+      "scenario_id": "BDD-01-AUTO-WAREHOUSE",
+      "expected_disposition": "AUTO_QUOTE",
+      "actual_disposition": "AUTO_QUOTE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-02-AUTO-OFFICE-INDY",
+      "expected_disposition": "AUTO_QUOTE",
+      "actual_disposition": "AUTO_QUOTE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-03-AUTO-CLINIC-MN",
+      "expected_disposition": "AUTO_QUOTE",
+      "actual_disposition": "AUTO_QUOTE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-04-AUTO-TECH-NC",
+      "expected_disposition": "AUTO_QUOTE",
+      "actual_disposition": "AUTO_QUOTE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-05-STD-MID-TIV",
+      "expected_disposition": "STANDARD_QUEUE",
+      "actual_disposition": "STANDARD_QUEUE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-06-STD-PARTIAL-SPRINKLER",
+      "expected_disposition": "STANDARD_QUEUE",
+      "actual_disposition": "STANDARD_QUEUE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-07-STD-TIER2-GROCERY",
+      "expected_disposition": "STANDARD_QUEUE",
+      "actual_disposition": "STANDARD_QUEUE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-08-STD-HOTEL-DENVER",
+      "expected_disposition": "STANDARD_QUEUE",
+      "actual_disposition": "STANDARD_QUEUE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-09-REF-HIGH-TIV",
+      "expected_disposition": "SENIOR_REFERRAL",
+      "actual_disposition": "SENIOR_REFERRAL",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-10-REF-COASTAL-FLOOD",
+      "expected_disposition": "SENIOR_REFERRAL",
+      "actual_disposition": "SENIOR_REFERRAL",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-11-REF-LOSS-SEVERITY",
+      "expected_disposition": "SENIOR_REFERRAL",
+      "actual_disposition": "SENIOR_REFERRAL",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-12-REF-OLD-ROOF",
+      "expected_disposition": "SENIOR_REFERRAL",
+      "actual_disposition": "SENIOR_REFERRAL",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-13-REF-CAD-BACKDATED",
+      "expected_disposition": "SENIOR_REFERRAL",
+      "actual_disposition": "SENIOR_REFERRAL",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-14-INC-SHORT-LOSS-RUNS",
+      "expected_disposition": "INCOMPLETE_SUBMISSION",
+      "actual_disposition": "INCOMPLETE_SUBMISSION",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-15-INC-MISSING-LOSS-RUNS",
+      "expected_disposition": "INCOMPLETE_SUBMISSION",
+      "actual_disposition": "INCOMPLETE_SUBMISSION",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-16-INC-NO-ACORD",
+      "expected_disposition": "INCOMPLETE_SUBMISSION",
+      "actual_disposition": "INCOMPLETE_SUBMISSION",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-17-DEC-PROHIBITED-PYRO",
+      "expected_disposition": "DECLINE",
+      "actual_disposition": "DECLINE",
+      "disposition_match": true,
+      "field_f1": 0.9851,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-18-DEC-VACANCY-55",
+      "expected_disposition": "DECLINE",
+      "actual_disposition": "DECLINE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-19-DEC-TIV-120M",
+      "expected_disposition": "DECLINE",
+      "actual_disposition": "DECLINE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    },
+    {
+      "scenario_id": "BDD-20-DEC-FRAME-UNSPRINKLERED",
+      "expected_disposition": "DECLINE",
+      "actual_disposition": "DECLINE",
+      "disposition_match": true,
+      "field_f1": 1.0,
+      "tiv_math_valid": true,
+      "final_status": "RELEASED"
+    }
+  ]
+}

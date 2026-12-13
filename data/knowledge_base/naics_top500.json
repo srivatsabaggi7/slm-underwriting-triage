@@ -1,0 +1,2502 @@
+[
+  {
+    "code": "493110",
+    "title": "General Warehousing and Storage",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493120",
+    "title": "Refrigerated Warehousing and Storage",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "493130",
+    "title": "Farm Product Warehousing and Storage",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "531110",
+    "title": "Lessors of Residential Buildings and Dwellings",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531120",
+    "title": "Lessors of Nonresidential Buildings (except Miniwarehouses)",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531130",
+    "title": "Lessors of Miniwarehouses and Self-Storage Units",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541110",
+    "title": "Offices of Lawyers",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541211",
+    "title": "Offices of Certified Public Accountants",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541330",
+    "title": "Engineering Services",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541511",
+    "title": "Custom Computer Programming Services",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541611",
+    "title": "Administrative Management and General Management Consulting",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524210",
+    "title": "Insurance Agencies and Brokerages",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "445110",
+    "title": "Supermarkets and Other Grocery Retailers",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445320",
+    "title": "Beer, Wine, and Liquor Retailers",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "441110",
+    "title": "New Car Dealers",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444110",
+    "title": "Home Centers",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455110",
+    "title": "Department Stores",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722511",
+    "title": "Full-Service Restaurants",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722513",
+    "title": "Limited-Service Restaurants",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721110",
+    "title": "Hotels (except Casino Hotels) and Motels",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "621111",
+    "title": "Offices of Physicians (except Mental Health Specialists)",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "622110",
+    "title": "General Medical and Surgical Hospitals",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "611110",
+    "title": "Elementary and Secondary Schools",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611310",
+    "title": "Colleges, Universities, and Professional Schools",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "332710",
+    "title": "Machine Shops",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "332312",
+    "title": "Fabricated Structural Metal Manufacturing",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "323111",
+    "title": "Commercial Printing (except Screen and Books)",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311812",
+    "title": "Commercial Bakeries",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "312120",
+    "title": "Breweries",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321999",
+    "title": "All Other Miscellaneous Wood Product Manufacturing",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "321113",
+    "title": "Sawmills",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "326199",
+    "title": "All Other Plastics Product Manufacturing",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325199",
+    "title": "All Other Basic Organic Chemical Manufacturing",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "424710",
+    "title": "Petroleum Bulk Stations and Terminals",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "562920",
+    "title": "Materials Recovery Facilities (Recycling)",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325920",
+    "title": "Explosives Manufacturing (Prohibited Class)",
+    "hazard_grade": "Prohibited"
+  },
+  {
+    "code": "325998",
+    "title": "Pyrotechnics / Fireworks Manufacturing (Prohibited Class)",
+    "hazard_grade": "Prohibited"
+  },
+  {
+    "code": "111998",
+    "title": "Cannabis Cultivation & Dispensary Operations (Prohibited Class)",
+    "hazard_grade": "Prohibited"
+  },
+  {
+    "code": "459991",
+    "title": "Tobacco, Electronic Cigarette, and Vape Stores",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "713990",
+    "title": "Other Amusement and Recreation Industries",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811111",
+    "title": "General Automotive Repair",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "812320",
+    "title": "Drycleaning and Laundry Services (except Coin-Operated)",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "423830",
+    "title": "Industrial Machinery and Equipment Merchant Wholesalers",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424410",
+    "title": "General Line Grocery Merchant Wholesalers",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236220",
+    "title": "Commercial and Institutional Building Construction",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "484121",
+    "title": "General Freight Trucking, Long-Distance, Truckload",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334413",
+    "title": "Semiconductor and Related Device Manufacturing",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "339112",
+    "title": "Surgical and Medical Instrument Manufacturing",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "456110",
+    "title": "Pharmacies and Drug Retailers",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111110",
+    "title": "Crop Production - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236110",
+    "title": "Construction of Buildings - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238110",
+    "title": "Specialty Trade Contractors - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311110",
+    "title": "Food Manufacturing - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321110",
+    "title": "Wood Product Manufacturing - Class 110",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322110",
+    "title": "Paper Manufacturing - Class 110",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325110",
+    "title": "Chemical Manufacturing - Class 110",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332110",
+    "title": "Fabricated Metal Product Manufacturing - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333110",
+    "title": "Machinery Manufacturing - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334110",
+    "title": "Computer and Electronic Product Manufacturing - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339110",
+    "title": "Miscellaneous Manufacturing - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423110",
+    "title": "Merchant Wholesalers, Durable Goods - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424110",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458110",
+    "title": "Clothing and Accessories Retailers - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518110",
+    "title": "Computing Infrastructure & Data Centers - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522110",
+    "title": "Credit Intermediation and Related Activities - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523110",
+    "title": "Securities and Financial Investments - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524110",
+    "title": "Insurance Carriers and Related Activities - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561110",
+    "title": "Administrative and Support Services - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621110",
+    "title": "Ambulatory Health Care Services - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623110",
+    "title": "Nursing and Residential Care Facilities - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711110",
+    "title": "Performing Arts and Spectator Sports - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722110",
+    "title": "Food Services and Drinking Places - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811110",
+    "title": "Repair and Maintenance Services - Class 110",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813110",
+    "title": "Religious, Civic, and Professional Organizations - Class 110",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111111",
+    "title": "Crop Production - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236111",
+    "title": "Construction of Buildings - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238111",
+    "title": "Specialty Trade Contractors - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311111",
+    "title": "Food Manufacturing - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321111",
+    "title": "Wood Product Manufacturing - Class 111",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322111",
+    "title": "Paper Manufacturing - Class 111",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325111",
+    "title": "Chemical Manufacturing - Class 111",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332111",
+    "title": "Fabricated Metal Product Manufacturing - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333111",
+    "title": "Machinery Manufacturing - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334111",
+    "title": "Computer and Electronic Product Manufacturing - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339111",
+    "title": "Miscellaneous Manufacturing - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423111",
+    "title": "Merchant Wholesalers, Durable Goods - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424111",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441111",
+    "title": "Motor Vehicle and Parts Dealers - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444111",
+    "title": "Building Material and Garden Equipment Dealers - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445111",
+    "title": "Food and Beverage Retailers - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455111",
+    "title": "General Merchandise Retailers - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458111",
+    "title": "Clothing and Accessories Retailers - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493111",
+    "title": "Warehousing and Storage - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518111",
+    "title": "Computing Infrastructure & Data Centers - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522111",
+    "title": "Credit Intermediation and Related Activities - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523111",
+    "title": "Securities and Financial Investments - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524111",
+    "title": "Insurance Carriers and Related Activities - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531111",
+    "title": "Real Estate Lessors and Property Management - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541111",
+    "title": "Professional, Scientific, and Technical Services - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561111",
+    "title": "Administrative and Support Services - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611111",
+    "title": "Educational Services - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623111",
+    "title": "Nursing and Residential Care Facilities - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711111",
+    "title": "Performing Arts and Spectator Sports - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721111",
+    "title": "Accommodation and Lodging - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722111",
+    "title": "Food Services and Drinking Places - Class 111",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813111",
+    "title": "Religious, Civic, and Professional Organizations - Class 111",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111112",
+    "title": "Crop Production - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236112",
+    "title": "Construction of Buildings - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238112",
+    "title": "Specialty Trade Contractors - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311112",
+    "title": "Food Manufacturing - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321112",
+    "title": "Wood Product Manufacturing - Class 112",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322112",
+    "title": "Paper Manufacturing - Class 112",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325112",
+    "title": "Chemical Manufacturing - Class 112",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332112",
+    "title": "Fabricated Metal Product Manufacturing - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333112",
+    "title": "Machinery Manufacturing - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334112",
+    "title": "Computer and Electronic Product Manufacturing - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "423112",
+    "title": "Merchant Wholesalers, Durable Goods - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424112",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441112",
+    "title": "Motor Vehicle and Parts Dealers - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444112",
+    "title": "Building Material and Garden Equipment Dealers - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445112",
+    "title": "Food and Beverage Retailers - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455112",
+    "title": "General Merchandise Retailers - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458112",
+    "title": "Clothing and Accessories Retailers - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493112",
+    "title": "Warehousing and Storage - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518112",
+    "title": "Computing Infrastructure & Data Centers - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522112",
+    "title": "Credit Intermediation and Related Activities - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523112",
+    "title": "Securities and Financial Investments - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524112",
+    "title": "Insurance Carriers and Related Activities - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531112",
+    "title": "Real Estate Lessors and Property Management - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541112",
+    "title": "Professional, Scientific, and Technical Services - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561112",
+    "title": "Administrative and Support Services - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611112",
+    "title": "Educational Services - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621112",
+    "title": "Ambulatory Health Care Services - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623112",
+    "title": "Nursing and Residential Care Facilities - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711112",
+    "title": "Performing Arts and Spectator Sports - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721112",
+    "title": "Accommodation and Lodging - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722112",
+    "title": "Food Services and Drinking Places - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811112",
+    "title": "Repair and Maintenance Services - Class 112",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813112",
+    "title": "Religious, Civic, and Professional Organizations - Class 112",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111113",
+    "title": "Crop Production - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236113",
+    "title": "Construction of Buildings - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238113",
+    "title": "Specialty Trade Contractors - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311113",
+    "title": "Food Manufacturing - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "322113",
+    "title": "Paper Manufacturing - Class 113",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325113",
+    "title": "Chemical Manufacturing - Class 113",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332113",
+    "title": "Fabricated Metal Product Manufacturing - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333113",
+    "title": "Machinery Manufacturing - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334113",
+    "title": "Computer and Electronic Product Manufacturing - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339113",
+    "title": "Miscellaneous Manufacturing - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423113",
+    "title": "Merchant Wholesalers, Durable Goods - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424113",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441113",
+    "title": "Motor Vehicle and Parts Dealers - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444113",
+    "title": "Building Material and Garden Equipment Dealers - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445113",
+    "title": "Food and Beverage Retailers - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455113",
+    "title": "General Merchandise Retailers - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458113",
+    "title": "Clothing and Accessories Retailers - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493113",
+    "title": "Warehousing and Storage - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518113",
+    "title": "Computing Infrastructure & Data Centers - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522113",
+    "title": "Credit Intermediation and Related Activities - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523113",
+    "title": "Securities and Financial Investments - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524113",
+    "title": "Insurance Carriers and Related Activities - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531113",
+    "title": "Real Estate Lessors and Property Management - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541113",
+    "title": "Professional, Scientific, and Technical Services - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561113",
+    "title": "Administrative and Support Services - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611113",
+    "title": "Educational Services - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621113",
+    "title": "Ambulatory Health Care Services - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623113",
+    "title": "Nursing and Residential Care Facilities - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711113",
+    "title": "Performing Arts and Spectator Sports - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721113",
+    "title": "Accommodation and Lodging - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722113",
+    "title": "Food Services and Drinking Places - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811113",
+    "title": "Repair and Maintenance Services - Class 113",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813113",
+    "title": "Religious, Civic, and Professional Organizations - Class 113",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111114",
+    "title": "Crop Production - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236114",
+    "title": "Construction of Buildings - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238114",
+    "title": "Specialty Trade Contractors - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311114",
+    "title": "Food Manufacturing - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321114",
+    "title": "Wood Product Manufacturing - Class 114",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322114",
+    "title": "Paper Manufacturing - Class 114",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325114",
+    "title": "Chemical Manufacturing - Class 114",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332114",
+    "title": "Fabricated Metal Product Manufacturing - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333114",
+    "title": "Machinery Manufacturing - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334114",
+    "title": "Computer and Electronic Product Manufacturing - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339114",
+    "title": "Miscellaneous Manufacturing - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423114",
+    "title": "Merchant Wholesalers, Durable Goods - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424114",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441114",
+    "title": "Motor Vehicle and Parts Dealers - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444114",
+    "title": "Building Material and Garden Equipment Dealers - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445114",
+    "title": "Food and Beverage Retailers - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455114",
+    "title": "General Merchandise Retailers - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458114",
+    "title": "Clothing and Accessories Retailers - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493114",
+    "title": "Warehousing and Storage - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518114",
+    "title": "Computing Infrastructure & Data Centers - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522114",
+    "title": "Credit Intermediation and Related Activities - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523114",
+    "title": "Securities and Financial Investments - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524114",
+    "title": "Insurance Carriers and Related Activities - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531114",
+    "title": "Real Estate Lessors and Property Management - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541114",
+    "title": "Professional, Scientific, and Technical Services - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561114",
+    "title": "Administrative and Support Services - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611114",
+    "title": "Educational Services - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621114",
+    "title": "Ambulatory Health Care Services - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623114",
+    "title": "Nursing and Residential Care Facilities - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711114",
+    "title": "Performing Arts and Spectator Sports - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721114",
+    "title": "Accommodation and Lodging - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722114",
+    "title": "Food Services and Drinking Places - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811114",
+    "title": "Repair and Maintenance Services - Class 114",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813114",
+    "title": "Religious, Civic, and Professional Organizations - Class 114",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111115",
+    "title": "Crop Production - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236115",
+    "title": "Construction of Buildings - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238115",
+    "title": "Specialty Trade Contractors - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311115",
+    "title": "Food Manufacturing - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321115",
+    "title": "Wood Product Manufacturing - Class 115",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322115",
+    "title": "Paper Manufacturing - Class 115",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325115",
+    "title": "Chemical Manufacturing - Class 115",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332115",
+    "title": "Fabricated Metal Product Manufacturing - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333115",
+    "title": "Machinery Manufacturing - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334115",
+    "title": "Computer and Electronic Product Manufacturing - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339115",
+    "title": "Miscellaneous Manufacturing - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423115",
+    "title": "Merchant Wholesalers, Durable Goods - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424115",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441115",
+    "title": "Motor Vehicle and Parts Dealers - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444115",
+    "title": "Building Material and Garden Equipment Dealers - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445115",
+    "title": "Food and Beverage Retailers - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455115",
+    "title": "General Merchandise Retailers - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458115",
+    "title": "Clothing and Accessories Retailers - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493115",
+    "title": "Warehousing and Storage - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518115",
+    "title": "Computing Infrastructure & Data Centers - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522115",
+    "title": "Credit Intermediation and Related Activities - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523115",
+    "title": "Securities and Financial Investments - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524115",
+    "title": "Insurance Carriers and Related Activities - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531115",
+    "title": "Real Estate Lessors and Property Management - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541115",
+    "title": "Professional, Scientific, and Technical Services - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561115",
+    "title": "Administrative and Support Services - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611115",
+    "title": "Educational Services - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621115",
+    "title": "Ambulatory Health Care Services - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623115",
+    "title": "Nursing and Residential Care Facilities - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711115",
+    "title": "Performing Arts and Spectator Sports - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721115",
+    "title": "Accommodation and Lodging - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722115",
+    "title": "Food Services and Drinking Places - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811115",
+    "title": "Repair and Maintenance Services - Class 115",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813115",
+    "title": "Religious, Civic, and Professional Organizations - Class 115",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111116",
+    "title": "Crop Production - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236116",
+    "title": "Construction of Buildings - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238116",
+    "title": "Specialty Trade Contractors - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311116",
+    "title": "Food Manufacturing - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321116",
+    "title": "Wood Product Manufacturing - Class 116",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322116",
+    "title": "Paper Manufacturing - Class 116",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325116",
+    "title": "Chemical Manufacturing - Class 116",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332116",
+    "title": "Fabricated Metal Product Manufacturing - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333116",
+    "title": "Machinery Manufacturing - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334116",
+    "title": "Computer and Electronic Product Manufacturing - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339116",
+    "title": "Miscellaneous Manufacturing - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423116",
+    "title": "Merchant Wholesalers, Durable Goods - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424116",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441116",
+    "title": "Motor Vehicle and Parts Dealers - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444116",
+    "title": "Building Material and Garden Equipment Dealers - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445116",
+    "title": "Food and Beverage Retailers - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455116",
+    "title": "General Merchandise Retailers - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458116",
+    "title": "Clothing and Accessories Retailers - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493116",
+    "title": "Warehousing and Storage - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518116",
+    "title": "Computing Infrastructure & Data Centers - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522116",
+    "title": "Credit Intermediation and Related Activities - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523116",
+    "title": "Securities and Financial Investments - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524116",
+    "title": "Insurance Carriers and Related Activities - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531116",
+    "title": "Real Estate Lessors and Property Management - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541116",
+    "title": "Professional, Scientific, and Technical Services - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561116",
+    "title": "Administrative and Support Services - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611116",
+    "title": "Educational Services - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621116",
+    "title": "Ambulatory Health Care Services - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623116",
+    "title": "Nursing and Residential Care Facilities - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711116",
+    "title": "Performing Arts and Spectator Sports - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721116",
+    "title": "Accommodation and Lodging - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722116",
+    "title": "Food Services and Drinking Places - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811116",
+    "title": "Repair and Maintenance Services - Class 116",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813116",
+    "title": "Religious, Civic, and Professional Organizations - Class 116",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111117",
+    "title": "Crop Production - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236117",
+    "title": "Construction of Buildings - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238117",
+    "title": "Specialty Trade Contractors - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311117",
+    "title": "Food Manufacturing - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321117",
+    "title": "Wood Product Manufacturing - Class 117",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322117",
+    "title": "Paper Manufacturing - Class 117",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325117",
+    "title": "Chemical Manufacturing - Class 117",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332117",
+    "title": "Fabricated Metal Product Manufacturing - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333117",
+    "title": "Machinery Manufacturing - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334117",
+    "title": "Computer and Electronic Product Manufacturing - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339117",
+    "title": "Miscellaneous Manufacturing - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423117",
+    "title": "Merchant Wholesalers, Durable Goods - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424117",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441117",
+    "title": "Motor Vehicle and Parts Dealers - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444117",
+    "title": "Building Material and Garden Equipment Dealers - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445117",
+    "title": "Food and Beverage Retailers - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455117",
+    "title": "General Merchandise Retailers - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458117",
+    "title": "Clothing and Accessories Retailers - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493117",
+    "title": "Warehousing and Storage - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518117",
+    "title": "Computing Infrastructure & Data Centers - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522117",
+    "title": "Credit Intermediation and Related Activities - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523117",
+    "title": "Securities and Financial Investments - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524117",
+    "title": "Insurance Carriers and Related Activities - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531117",
+    "title": "Real Estate Lessors and Property Management - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541117",
+    "title": "Professional, Scientific, and Technical Services - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561117",
+    "title": "Administrative and Support Services - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611117",
+    "title": "Educational Services - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621117",
+    "title": "Ambulatory Health Care Services - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623117",
+    "title": "Nursing and Residential Care Facilities - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711117",
+    "title": "Performing Arts and Spectator Sports - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721117",
+    "title": "Accommodation and Lodging - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722117",
+    "title": "Food Services and Drinking Places - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811117",
+    "title": "Repair and Maintenance Services - Class 117",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813117",
+    "title": "Religious, Civic, and Professional Organizations - Class 117",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111118",
+    "title": "Crop Production - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236118",
+    "title": "Construction of Buildings - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238118",
+    "title": "Specialty Trade Contractors - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311118",
+    "title": "Food Manufacturing - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321118",
+    "title": "Wood Product Manufacturing - Class 118",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322118",
+    "title": "Paper Manufacturing - Class 118",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325118",
+    "title": "Chemical Manufacturing - Class 118",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332118",
+    "title": "Fabricated Metal Product Manufacturing - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333118",
+    "title": "Machinery Manufacturing - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334118",
+    "title": "Computer and Electronic Product Manufacturing - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339118",
+    "title": "Miscellaneous Manufacturing - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423118",
+    "title": "Merchant Wholesalers, Durable Goods - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424118",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441118",
+    "title": "Motor Vehicle and Parts Dealers - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444118",
+    "title": "Building Material and Garden Equipment Dealers - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445118",
+    "title": "Food and Beverage Retailers - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455118",
+    "title": "General Merchandise Retailers - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458118",
+    "title": "Clothing and Accessories Retailers - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493118",
+    "title": "Warehousing and Storage - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518118",
+    "title": "Computing Infrastructure & Data Centers - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522118",
+    "title": "Credit Intermediation and Related Activities - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523118",
+    "title": "Securities and Financial Investments - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524118",
+    "title": "Insurance Carriers and Related Activities - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531118",
+    "title": "Real Estate Lessors and Property Management - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541118",
+    "title": "Professional, Scientific, and Technical Services - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561118",
+    "title": "Administrative and Support Services - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611118",
+    "title": "Educational Services - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621118",
+    "title": "Ambulatory Health Care Services - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623118",
+    "title": "Nursing and Residential Care Facilities - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711118",
+    "title": "Performing Arts and Spectator Sports - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721118",
+    "title": "Accommodation and Lodging - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722118",
+    "title": "Food Services and Drinking Places - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811118",
+    "title": "Repair and Maintenance Services - Class 118",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813118",
+    "title": "Religious, Civic, and Professional Organizations - Class 118",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111119",
+    "title": "Crop Production - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236119",
+    "title": "Construction of Buildings - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238119",
+    "title": "Specialty Trade Contractors - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311119",
+    "title": "Food Manufacturing - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321119",
+    "title": "Wood Product Manufacturing - Class 119",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322119",
+    "title": "Paper Manufacturing - Class 119",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325119",
+    "title": "Chemical Manufacturing - Class 119",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332119",
+    "title": "Fabricated Metal Product Manufacturing - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333119",
+    "title": "Machinery Manufacturing - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334119",
+    "title": "Computer and Electronic Product Manufacturing - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339119",
+    "title": "Miscellaneous Manufacturing - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423119",
+    "title": "Merchant Wholesalers, Durable Goods - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424119",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441119",
+    "title": "Motor Vehicle and Parts Dealers - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444119",
+    "title": "Building Material and Garden Equipment Dealers - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445119",
+    "title": "Food and Beverage Retailers - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455119",
+    "title": "General Merchandise Retailers - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458119",
+    "title": "Clothing and Accessories Retailers - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493119",
+    "title": "Warehousing and Storage - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518119",
+    "title": "Computing Infrastructure & Data Centers - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522119",
+    "title": "Credit Intermediation and Related Activities - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523119",
+    "title": "Securities and Financial Investments - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524119",
+    "title": "Insurance Carriers and Related Activities - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531119",
+    "title": "Real Estate Lessors and Property Management - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541119",
+    "title": "Professional, Scientific, and Technical Services - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561119",
+    "title": "Administrative and Support Services - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611119",
+    "title": "Educational Services - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621119",
+    "title": "Ambulatory Health Care Services - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623119",
+    "title": "Nursing and Residential Care Facilities - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711119",
+    "title": "Performing Arts and Spectator Sports - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721119",
+    "title": "Accommodation and Lodging - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722119",
+    "title": "Food Services and Drinking Places - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811119",
+    "title": "Repair and Maintenance Services - Class 119",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813119",
+    "title": "Religious, Civic, and Professional Organizations - Class 119",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111120",
+    "title": "Crop Production - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236120",
+    "title": "Construction of Buildings - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238120",
+    "title": "Specialty Trade Contractors - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311120",
+    "title": "Food Manufacturing - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321120",
+    "title": "Wood Product Manufacturing - Class 120",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322120",
+    "title": "Paper Manufacturing - Class 120",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325120",
+    "title": "Chemical Manufacturing - Class 120",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332120",
+    "title": "Fabricated Metal Product Manufacturing - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333120",
+    "title": "Machinery Manufacturing - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334120",
+    "title": "Computer and Electronic Product Manufacturing - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339120",
+    "title": "Miscellaneous Manufacturing - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423120",
+    "title": "Merchant Wholesalers, Durable Goods - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424120",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441120",
+    "title": "Motor Vehicle and Parts Dealers - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444120",
+    "title": "Building Material and Garden Equipment Dealers - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445120",
+    "title": "Food and Beverage Retailers - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455120",
+    "title": "General Merchandise Retailers - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458120",
+    "title": "Clothing and Accessories Retailers - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518120",
+    "title": "Computing Infrastructure & Data Centers - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522120",
+    "title": "Credit Intermediation and Related Activities - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523120",
+    "title": "Securities and Financial Investments - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524120",
+    "title": "Insurance Carriers and Related Activities - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541120",
+    "title": "Professional, Scientific, and Technical Services - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561120",
+    "title": "Administrative and Support Services - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611120",
+    "title": "Educational Services - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621120",
+    "title": "Ambulatory Health Care Services - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623120",
+    "title": "Nursing and Residential Care Facilities - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711120",
+    "title": "Performing Arts and Spectator Sports - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721120",
+    "title": "Accommodation and Lodging - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722120",
+    "title": "Food Services and Drinking Places - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811120",
+    "title": "Repair and Maintenance Services - Class 120",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813120",
+    "title": "Religious, Civic, and Professional Organizations - Class 120",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111121",
+    "title": "Crop Production - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236121",
+    "title": "Construction of Buildings - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238121",
+    "title": "Specialty Trade Contractors - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311121",
+    "title": "Food Manufacturing - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321121",
+    "title": "Wood Product Manufacturing - Class 121",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322121",
+    "title": "Paper Manufacturing - Class 121",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325121",
+    "title": "Chemical Manufacturing - Class 121",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332121",
+    "title": "Fabricated Metal Product Manufacturing - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333121",
+    "title": "Machinery Manufacturing - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334121",
+    "title": "Computer and Electronic Product Manufacturing - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339121",
+    "title": "Miscellaneous Manufacturing - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423121",
+    "title": "Merchant Wholesalers, Durable Goods - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424121",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441121",
+    "title": "Motor Vehicle and Parts Dealers - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444121",
+    "title": "Building Material and Garden Equipment Dealers - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445121",
+    "title": "Food and Beverage Retailers - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455121",
+    "title": "General Merchandise Retailers - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458121",
+    "title": "Clothing and Accessories Retailers - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493121",
+    "title": "Warehousing and Storage - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518121",
+    "title": "Computing Infrastructure & Data Centers - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522121",
+    "title": "Credit Intermediation and Related Activities - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523121",
+    "title": "Securities and Financial Investments - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524121",
+    "title": "Insurance Carriers and Related Activities - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531121",
+    "title": "Real Estate Lessors and Property Management - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541121",
+    "title": "Professional, Scientific, and Technical Services - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561121",
+    "title": "Administrative and Support Services - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611121",
+    "title": "Educational Services - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621121",
+    "title": "Ambulatory Health Care Services - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623121",
+    "title": "Nursing and Residential Care Facilities - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711121",
+    "title": "Performing Arts and Spectator Sports - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721121",
+    "title": "Accommodation and Lodging - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722121",
+    "title": "Food Services and Drinking Places - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811121",
+    "title": "Repair and Maintenance Services - Class 121",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813121",
+    "title": "Religious, Civic, and Professional Organizations - Class 121",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111122",
+    "title": "Crop Production - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236122",
+    "title": "Construction of Buildings - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238122",
+    "title": "Specialty Trade Contractors - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311122",
+    "title": "Food Manufacturing - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321122",
+    "title": "Wood Product Manufacturing - Class 122",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322122",
+    "title": "Paper Manufacturing - Class 122",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325122",
+    "title": "Chemical Manufacturing - Class 122",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332122",
+    "title": "Fabricated Metal Product Manufacturing - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333122",
+    "title": "Machinery Manufacturing - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334122",
+    "title": "Computer and Electronic Product Manufacturing - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339122",
+    "title": "Miscellaneous Manufacturing - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423122",
+    "title": "Merchant Wholesalers, Durable Goods - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424122",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441122",
+    "title": "Motor Vehicle and Parts Dealers - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444122",
+    "title": "Building Material and Garden Equipment Dealers - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445122",
+    "title": "Food and Beverage Retailers - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455122",
+    "title": "General Merchandise Retailers - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458122",
+    "title": "Clothing and Accessories Retailers - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493122",
+    "title": "Warehousing and Storage - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518122",
+    "title": "Computing Infrastructure & Data Centers - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522122",
+    "title": "Credit Intermediation and Related Activities - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523122",
+    "title": "Securities and Financial Investments - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524122",
+    "title": "Insurance Carriers and Related Activities - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "531122",
+    "title": "Real Estate Lessors and Property Management - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "541122",
+    "title": "Professional, Scientific, and Technical Services - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "561122",
+    "title": "Administrative and Support Services - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "611122",
+    "title": "Educational Services - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "621122",
+    "title": "Ambulatory Health Care Services - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "623122",
+    "title": "Nursing and Residential Care Facilities - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "711122",
+    "title": "Performing Arts and Spectator Sports - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "721122",
+    "title": "Accommodation and Lodging - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "722122",
+    "title": "Food Services and Drinking Places - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "811122",
+    "title": "Repair and Maintenance Services - Class 122",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "813122",
+    "title": "Religious, Civic, and Professional Organizations - Class 122",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "111123",
+    "title": "Crop Production - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "236123",
+    "title": "Construction of Buildings - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "238123",
+    "title": "Specialty Trade Contractors - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "311123",
+    "title": "Food Manufacturing - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "321123",
+    "title": "Wood Product Manufacturing - Class 123",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "322123",
+    "title": "Paper Manufacturing - Class 123",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "325123",
+    "title": "Chemical Manufacturing - Class 123",
+    "hazard_grade": "High"
+  },
+  {
+    "code": "332123",
+    "title": "Fabricated Metal Product Manufacturing - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "333123",
+    "title": "Machinery Manufacturing - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "334123",
+    "title": "Computer and Electronic Product Manufacturing - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "339123",
+    "title": "Miscellaneous Manufacturing - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "423123",
+    "title": "Merchant Wholesalers, Durable Goods - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "424123",
+    "title": "Merchant Wholesalers, Nondurable Goods - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "441123",
+    "title": "Motor Vehicle and Parts Dealers - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "444123",
+    "title": "Building Material and Garden Equipment Dealers - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "445123",
+    "title": "Food and Beverage Retailers - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "455123",
+    "title": "General Merchandise Retailers - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "458123",
+    "title": "Clothing and Accessories Retailers - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "493123",
+    "title": "Warehousing and Storage - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "518123",
+    "title": "Computing Infrastructure & Data Centers - Class 123",
+    "hazard_grade": "Moderate"
+  },
+  {
+    "code": "522123",
+    "title": "Credit Intermediation and Related Activities - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "523123",
+    "title": "Securities and Financial Investments - Class 123",
+    "hazard_grade": "Low"
+  },
+  {
+    "code": "524123",
+    "title": "Insurance Carriers and Related Activities - Class 123",
+    "hazard_grade": "Low"
+  }
+]
