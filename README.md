@@ -2,6 +2,8 @@
 
 An enterprise-grade, horizontally scalable **Commercial Property (P&C) Broker-Submission Intake & Underwriting Triage Engine** built with **LangGraph**, **Google AI Studio (`google-genai`)**, **Qdrant Hybrid Search**, **PostgreSQL 16 (JSONB + Alembic)**, **FastAPI (SSE)**, and a **React 19 + TypeScript + Tailwind v4 Underwriter Workbench**.
 
+> **Live Interactive Workbench Demo (GitHub Pages):** [https://srivatsabaggi7.github.io/slm-underwriting-triage/](https://srivatsabaggi7.github.io/slm-underwriting-triage/) *(client-side pipeline simulation; run `docker compose up --build -d` locally for live Gemini + Qdrant + PostgreSQL)*
+
 ### Live LangSmith Evaluation Benchmarks (`gemini-3.5-flash-lite` · 20 Multi-Page PDF Scenarios)
 
 | Metric | Live Score | Verification Target |

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { QueryClient, QueryClientProvider, useQuery } from "@tanstack/react-query";
 import { AlertOctagon, Layers, ShieldCheck, Upload } from "lucide-react";
-import { listSubmissions } from "./api/client";
+import { IS_DEMO_MODE, listSubmissions } from "./api/client";
 import { HitlConsoleView } from "./components/HitlConsoleView";
 import { IntakeTraceView } from "./components/IntakeTraceView";
 import { TriageQueueView } from "./components/TriageQueueView";
@@ -94,6 +94,22 @@ function WorkbenchShell() {
       </header>
 
       <main className="mx-auto max-w-7xl px-6 py-6">
+        {IS_DEMO_MODE && (
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-sky-500/30 bg-sky-500/10 px-4 py-2.5 text-xs text-sky-200">
+            <span>
+              <strong>Interactive GitHub Pages Demo Mode</strong> — Client-side simulation of the
+              4-stage LangGraph pipeline pre-loaded with 5 underwriting cases.
+            </span>
+            <a
+              href="https://github.com/srivatsabaggi7/slm-underwriting-triage"
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-sky-300 underline hover:text-white"
+            >
+              Run Docker Compose for live Gemini + Qdrant + Postgres →
+            </a>
+          </div>
+        )}
         {activeTab === "intake" && (
           <IntakeTraceView
             onCompleted={() => {

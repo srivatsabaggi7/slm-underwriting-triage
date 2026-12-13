@@ -1,3 +1,10 @@
+import {
+  createDemoSubmission,
+  getDemoSubmission,
+  listDemoSubmissions,
+  resolveDemoHitlSubmission,
+  subscribeDemoStream,
+} from "../data/demoFixtures";
 import type {
   CommercialPropertySubmission,
   SSEEventPayload,
@@ -6,6 +13,7 @@ import type {
   SubmitResponse,
 } from "../types/underwriting";
 
+export const IS_DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 const API_BASE = "/api/submissions";
 
 export async function submitBundle(
@@ -13,6 +21,9 @@ export async function submitBundle(
   rawEmailText: string,
   forceReprocess = false
 ): Promise<SubmitResponse> {
+  if (IS_DEMO_MODE) {
+    return createDemoSubmission(files, rawEmailText);
+  }
   const form = new FormData();
   form.append("raw_email_text", rawEmailText);
   form.append("force_reprocess", String(forceReprocess));
@@ -35,6 +46,9 @@ export async function listSubmissions(params?: {
   disposition?: string;
   final_status?: string;
 }): Promise<{ items: SubmissionSummary[]; count: number }> {
+  if (IS_DEMO_MODE) {
+    return listDemoSubmissions(params);
+  }
   const qs = new URLSearchParams();
   if (params?.disposition && params.disposition !== "ALL") {
     qs.set("disposition", params.disposition);
@@ -51,6 +65,9 @@ export async function listSubmissions(params?: {
 }
 
 export async function getSubmission(submissionId: string): Promise<SubmissionDetail> {
+  if (IS_DEMO_MODE) {
+    return getDemoSubmission(submissionId);
+  }
   const resp = await fetch(`${API_BASE}/${submissionId}`);
   if (!resp.ok) {
     throw new Error(`Submission ${submissionId} not found`);
@@ -63,6 +80,9 @@ export async function resolveHitlSubmission(
   correctedCope: CommercialPropertySubmission,
   reviewerNotes: string
 ): Promise<SubmissionDetail> {
+  if (IS_DEMO_MODE) {
+    return resolveDemoHitlSubmission(submissionId, correctedCope, reviewerNotes);
+  }
   const resp = await fetch(`${API_BASE}/${submissionId}/resolve`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -83,6 +103,9 @@ export function subscribeSubmissionStream(
   onEvent: (evt: SSEEventPayload) => void,
   onError?: (err: Event) => void
 ): () => void {
+  if (IS_DEMO_MODE) {
+    return subscribeDemoStream(submissionId, onEvent);
+  }
   const source = new EventSource(`${API_BASE}/${submissionId}/stream`);
   const eventTypes = [
     "SUBMISSION_RECEIVED",

@@ -9,7 +9,7 @@ import {
   UploadCloud,
   X,
 } from "lucide-react";
-import { getSubmission, submitBundle, subscribeSubmissionStream } from "../api/client";
+import { IS_DEMO_MODE, getSubmission, submitBundle, subscribeSubmissionStream } from "../api/client";
 import type { SSEEventPayload, SubmissionDetail } from "../types/underwriting";
 import { DispositionBadge, StatusBadge } from "./DispositionBadge";
 
@@ -263,6 +263,42 @@ export function IntakeTraceView({ onCompleted }: { onCompleted?: () => void }) {
           />
           Force reprocess (bypass SHA-256 duplicate bundle check)
         </label>
+
+        {IS_DEMO_MODE && (
+          <div className="mb-4 flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() =>
+                setEmailText(
+                  "ACORD 140 & SOV for Midwest Precision Logistics warehouse in Columbus OH. Clean 5-year loss runs."
+                )
+              }
+              className="rounded border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] text-emerald-300 hover:bg-emerald-500/20"
+            >
+              Preset: Auto-Quote
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                setEmailText(
+                  "Miami FL coastal retail plaza in Tier 1 Wind and Flood Zone AE (Senior Referral)."
+                )
+              }
+              className="rounded border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-[11px] text-amber-300 hover:bg-amber-500/20"
+            >
+              Preset: Coastal Referral
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                setEmailText("Blurry scanned ACORD 140 fax — illegible char density < 150 (HITL Demo).")
+              }
+              className="rounded border border-rose-500/30 bg-rose-500/10 px-2.5 py-1 text-[11px] text-rose-300 hover:bg-rose-500/20"
+            >
+              Preset: Blurry HITL
+            </button>
+          </div>
+        )}
 
         {errorMsg && (
           <div className="mb-4 rounded-lg border border-rose-500/40 bg-rose-500/10 p-3 text-xs text-rose-200">
